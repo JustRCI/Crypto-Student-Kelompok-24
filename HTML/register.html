@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../asset/css/style.css">
+    <link rel="icon" type="image/x-icon" href="../asset/img/Favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="relative min-h-screen w-full flex overflow-hidden bg-[#d1d5db]">
+        <div class="relative w-[60%] bg-[#0a051a] flex items-start justify-start p-12 z-10 animate-fade-in-left"
+            style="clip-path: polygon(0 0, 100% 0, 70% 100%, 0% 100%);">
+        <img src="../asset/img/icon.png" alt="Logo" class="h-20 w-auto animate-bounce-slow">
+            <div class="absolute bottom-[-10%] left-[-10%] w-96 h-96 bg-purple-900/30 blur-[120px] rounded-full"></div>
+        </div>
+
+  <div class="absolute right-0 w-[50%] h-full flex flex-col justify-center pl-40 pr-20 z-0">
+    
+    <div class="flex space-x-4 mb-8 border-b border-gray-400 pb-2 w-fit">
+      <button class="bg-[#0a051a] text-white px-6 py-2 rounded-full font-bold transition-transform hover:scale-105">Register</button>
+      <button class="text-gray-600 px-6 py-2 font-bold hover:text-black transition-colors">Sign in</button>
+    </div>
+
+    <div class="space-y-4 max-w-md animate-fade-in-up">
+      <input type="text" placeholder="Full name" class="w-full p-4 bg-gray-300/50 border border-black rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+      <input type="email" placeholder="Email" class="w-full p-4 bg-gray-300/50 border border-black rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+      <input type="password" placeholder="Password" class="w-full p-4 bg-gray-300/50 border border-black rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all">
+      
+      <label class="flex items-center space-x-3 text-xs text-gray-700">
+        <input type="checkbox" class="w-4 h-4 rounded border-gray-400">
+        <span>I agree that Crypto Students may send me marketing messages.</span>
+      </label>
+
+      <button class="bg-[#0a051a] text-white px-10 py-3 rounded-full font-bold hover:bg-purple-900 transition-all active:scale-95 shadow-lg">
+        Create account for free
+      </button>
+    </div>
+  </div>
+    </div>
+</body>
+</html>
